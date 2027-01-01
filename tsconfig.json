@@ -15,5 +15,5 @@
       "@ali-rasheed/ui/*": ["./src/*"]
     }
   },
-  "include": ["src"]
+  "include": ["src", "playground", "vite.config.ts"]
 }
