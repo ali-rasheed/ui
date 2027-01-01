@@ -36,6 +36,9 @@ To change a colour or radius in one project, override its variable (such as
 Add components here with `npx shadcn@latest add <name>`, then run
 `npm run typecheck`.
 
+`npm run dev` opens a page in `playground/` that shows every component. It isn't
+part of the package. Add new components to `playground/app.tsx`.
+
 To release, commit, then:
 
 ```bash

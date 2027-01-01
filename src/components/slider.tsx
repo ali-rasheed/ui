@@ -15,8 +15,12 @@ function Slider({
   min = 0,
   max = 100,
   "aria-label": label,
+  thumbLabels = ["Minimum", "Maximum"],
   ...props
-}: React.ComponentProps<typeof SliderRoot>) {
+}: React.ComponentProps<typeof SliderRoot> & {
+  /** Names for the thumbs of a range, in order. */
+  thumbLabels?: string[]
+}) {
   const _values = Array.isArray(value)
     ? value
     : Array.isArray(defaultValue)
@@ -42,7 +46,7 @@ function Slider({
           <SliderThumb
             key={index}
             index={index}
-            aria-label={_values.length === 1 ? label : undefined}
+            aria-label={_values.length === 1 ? label : thumbLabels[index]}
             className="relative block size-3 shrink-0 rounded-md border border-ring bg-white ring-ring/30 transition-[color,box-shadow] select-none after:absolute after:-inset-2 hover:ring-2 focus-visible:ring-2 focus-visible:outline-hidden active:ring-2 disabled:pointer-events-none disabled:opacity-50"
           />
         ))}
