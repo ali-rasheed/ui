@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "ui-sdk-mira",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles.css",
+    "baseColor": "mist",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "hugeicons",
+  "rtl": true,
+  "aliases": {
+    "components": "@ali-rasheed/ui/components",
+    "ui": "@ali-rasheed/ui/components",
+    "utils": "@ali-rasheed/ui/lib/utils",
+    "lib": "@ali-rasheed/ui/lib",
+    "hooks": "@ali-rasheed/ui/hooks"
+  },
+  "menuColor": "inverted-translucent",
+  "menuAccent": "subtle",
+  "registries": {}
+}
