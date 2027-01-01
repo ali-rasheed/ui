@@ -7,7 +7,7 @@ Shared shadcn components and theme: UI SDK base, Mira style.
 Needs React 19 and Tailwind CSS 4.
 
 ```bash
-npm install github:ali-rasheed/ui#v0.1.0
+npm install github:ali-rasheed/ui#v0.2.0
 ```
 
 In the project's main CSS file:
